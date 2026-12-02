@@ -4,7 +4,7 @@
   "repositories": {
     "mod": {
       "github": {
-        "owner": "CH3NGYZ",
+        "owner": "CH3NGY2",
         "repo": "Overcooked-2-HostUtilities-Stable-Releases",
         "branch": "main"
       },
@@ -16,7 +16,7 @@
     },
     "resources": {
       "github": {
-        "owner": "CH3NGYZ",
+        "owner": "CH3NGY2",
         "repo": "Overcooked-2-HostUtilities-ResourceFiles",
         "branch": "main"
       },
