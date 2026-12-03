@@ -5,12 +5,12 @@
     "mod": {
       "github": {
         "owner": "CH3NGY2",
-        "repo": "Overcooked-2-HostUtilities-Stable-Releases",
+        "repo": "Overcooked-2-HostUtilities-Stable",
         "branch": "main"
       },
       "gitee": {
         "owner": "ch3ngyz",
-        "repo": "Overcooked-2-HostUtilities-Stable-Releases",
+        "repo": "Overcooked-2-HostUtilities-Stable",
         "branch": "main"
       }
     },
@@ -22,7 +22,19 @@
       },
       "gitee": {
         "owner": "ch3ngyz",
-        "repo": "Overcooked-2-HostUtilities-Resources",
+        "repo": "Overcooked-2-HostUtilities-ResourceFiles",
+        "branch": "main"
+      }
+    },
+    "modsettingsmanager": {
+      "github": {
+        "owner": "CH3NGY2",
+        "repo": "Overcooked-2-ModSettings",
+        "branch": "main"
+      },
+      "gitee": {
+        "owner": "ch3ngyz",
+        "repo": "Overcooked-2-ModSettings",
         "branch": "main"
       }
     }
