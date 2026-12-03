@@ -462,14 +462,6 @@
       }
     ]
   },
-  "configurationmanager": {
-    "tag": "v19.0",
-    "version": "19.0",
-    "url": "https://github.com/BepInEx/BepInEx.ConfigurationManager/releases/download/v19.0/BepInEx.ConfigurationManager_BepInEx5_v19.0.zip",
-    "size": 84258,
-    "sha256": "eed83f6e6accbdd0c3771f3061a6ae05b979b9b9b8a00dead69aabc1bf5fe950",
-    "changelog": "安装后需重启游戏，然后才能通过 P 键打开配置面板。"
-  },
   "modsettingsmanager": {
     "releases": [
       {
