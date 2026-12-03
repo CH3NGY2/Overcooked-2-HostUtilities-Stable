@@ -426,39 +426,6 @@
           "pt-br": "O volume do áudio foi reduzido."
         },
         "changelogsSha256": "2c563abb45152a541710ac6e1e494b8683c6c8b50a0cbfb03d1e2118b9ed6e6a"
-      },
-      {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
-        "minModVersion": "1.8.7.23",
-        "resourceFormat": 1,
-        "changelog": "压缩音频。",
-        "sourceCommit": "7613611a86ced923ed01667d0c6c4c819b1ebaf3",
-        "assets": [
-          {
-            "name": "HostUtilities.Resources.zip",
-            "size": 9405097,
-            "sha256": "99a8e019b7cdb483489e094f072982727da4a9b2941e34d6c473371ce0039dea"
-          },
-          {
-            "name": "HostUtilities.Resources.manifest",
-            "size": 70574,
-            "sha256": "96c1109a190323023bab04b3658049c6f933f7bb1cd46c0ee6f77a44fdebdf94"
-          },
-          {
-            "name": "release-metadata.json",
-            "size": 629,
-            "sha256": "2a97a55330e7fbdec8c7b0b14b1b830c4197318e188bb8b92e28133679d3e0f0"
-          }
-        ],
-        "publishedAt": "2026-10-15T22:36:47Z",
-        "changelogSha256": "9c3de9dd8aa3f099147ba831c84787734046ece3b0f1753f524b8710039a0209",
-        "changelogs": {
-          "zh-cn": "压缩音频。",
-          "en-us": "Compressed audio files to reduce resource package size.",
-          "ko-kr": "리소스 패키지의 크기를 줄이기 위해 오디오 파일을 압축했습니다."
-        },
-        "changelogsSha256": "d600e5c709ad5204bfda10e5d30d73e65c7dbcf6895902e2a238b6af582a16de"
       }
     ]
   },
@@ -487,32 +454,6 @@
             "name": "OC2ModSettings-v1.3.2.zip",
             "size": 87365,
             "sha256": "4d725e2b26297032b8fe8dbb38bd7b65c3b61966945900f694f1040567175a9e"
-          }
-        ]
-      },
-      {
-        "tag": "v1.3.1",
-        "version": "1.3.1",
-        "publishedAt": "2026-11-26T20:16:33Z",
-        "changelogs": {
-          "en-us": "- Category headings, setting names, and standalone action titles in the right pane now use the same font as the **Refresh** button. The panel's main title keeps its original font.",
-          "de": "- Die Kategorieüberschriften, Namen der Einstellungen und Titel eigenständiger Aktionen im rechten Bereich verwenden jetzt dieselbe Schriftart wie die Schaltfläche **Aktualisieren**. Die Schriftart des Haupttitels bleibt unverändert.",
-          "fr": "- Les titres des catégories, les noms des paramètres et les titres des actions autonomes dans le volet de droite utilisent désormais la même police que le bouton **Actualiser**. La police du titre principal du panneau reste inchangée.",
-          "it": "- Le intestazioni delle categorie, i nomi delle impostazioni e i titoli delle azioni indipendenti nel riquadro di destra ora usano lo stesso carattere del pulsante **Aggiorna**. Il carattere del titolo principale del pannello non cambia.",
-          "ko-kr": "- 오른쪽 패널의 분류 제목, 설정 이름, 독립 실행 항목 제목은 이제 **새로 고침** 버튼과 같은 글꼴로 표시됩니다. 패널의 메인 제목 글꼴은 그대로입니다.",
-          "es": "- Los encabezados de las categorías, los nombres de los ajustes y los títulos de las acciones independientes del panel derecho ahora usan la misma tipografía que el botón **Actualizar**. La tipografía del título principal del panel no cambia.",
-          "zh-cn": "- 右栏的分区标题、配置项名称和独立动作标题现在使用与「刷新」按钮相同的字体。面板主标题的字体不变。",
-          "zh-tw": "- 右欄的分區標題、設定項目名稱和獨立動作標題，現在使用與「重新整理」按鈕相同的字型。面板主標題的字型不變。",
-          "ru": "- Заголовки разделов, названия настроек и заголовки отдельных действий на правой панели теперь отображаются тем же шрифтом, что и кнопка «Обновить». Шрифт главного заголовка панели не изменился.",
-          "ja-jp": "- 右側のパネルのカテゴリ見出し、設定項目名、独立したアクションのタイトルが、**更新**ボタンと同じ書体で表示されるようになりました。パネルのメインタイトルの書体は変わりません。",
-          "pl": "- Nagłówki kategorii, nazwy ustawień i tytuły samodzielnych akcji w prawym panelu są teraz wyświetlane tą samą czcionką co przycisk **Odśwież**. Czcionka głównego tytułu panelu pozostaje bez zmian.",
-          "pt-br": "- Os títulos das categorias, os nomes das configurações e os títulos das ações independentes no painel direito agora usam a mesma fonte do botão **Atualizar**. A fonte do título principal do painel continua a mesma."
-        },
-        "assets": [
-          {
-            "name": "OC2ModSettings-v1.3.1.zip",
-            "size": 87055,
-            "sha256": "8adec7b3295ebbda3757209a7766b59a96caeaf665f195b2d89fc144c92181f6"
           }
         ]
       }
