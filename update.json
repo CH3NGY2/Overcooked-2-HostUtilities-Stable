@@ -391,25 +391,25 @@
         "minModVersion": "1.9.0",
         "resourceFormat": 1,
         "changelog": "降低音频音量。",
-        "sourceCommit": "5dcde704c73b2355e4fd2fa0789a3e6582295c76",
+        "sourceCommit": "2aeeba2361b0645271c66abf9ad0296e36e808c9",
         "assets": [
           {
             "name": "HostUtilities.Resources.zip",
-            "size": 9324884,
-            "sha256": "b2de46b26555245b24555041eb87ea6dbb341d7d7b7f21553302ba903bc6fc16"
+            "size": 9324882,
+            "sha256": "d1911e088bcb6c983e610cb7a192dce7a6a584e8f1a256769bf14221112ad299"
           },
           {
             "name": "HostUtilities.Resources.manifest",
             "size": 70749,
-            "sha256": "ef42d8cbc727da7b31993edbc34c37a40b809258b75e790d7826873aa3cd6db2"
+            "sha256": "f7d9414007f3d1d2c440d9d75a0c42e311ad3e51244baea22a98cfbe5933a1a5"
           },
           {
             "name": "release-metadata.json",
-            "size": 551,
-            "sha256": "658543a248bcdb0e3777e745bcf35e1d15dd200bdcf735920f0f2b43fa97b804"
+            "size": 1004,
+            "sha256": "c93ee020cd6574e7ab44aee3e1dee1e54d87e030cf542af66aac047f33827bb5"
           }
         ],
-        "publishedAt": "2026-12-02T22:29:28Z",
+        "publishedAt": "2026-12-03T11:34:23Z",
         "changelogSha256": "696cddfefb3d1c47bc130f1722853cf2a4908e474df084c294a3524916abaeec",
         "changelogs": {
           "en-us": "Reduced audio volume.",
