@@ -432,28 +432,54 @@
   "modsettingsmanager": {
     "releases": [
       {
-        "tag": "v1.3.2",
-        "version": "1.3.2",
-        "publishedAt": "2026-11-30T13:21:48Z",
+        "tag": "v1.3.4",
+        "version": "1.3.4",
+        "publishedAt": "2026-12-10T20:27:44Z",
         "changelogs": {
-          "en-us": "- The MOD list now shows each loaded MOD's version to the left of its pin icon.",
-          "de": "- In der MOD-Liste steht die Version jedes geladenen MODs jetzt links neben dem Stecknadelsymbol.",
-          "fr": "- Dans la liste des MODs, la version de chaque MOD chargé s’affiche désormais à gauche de son icône d’épinglage.",
-          "it": "- Nell’elenco delle MOD, la versione di ogni MOD caricata compare ora a sinistra dell’icona della puntina.",
-          "ko-kr": "- MOD 목록에서 불러온 각 MOD의 버전이 고정 아이콘 왼쪽에 표시됩니다.",
-          "es": "- La lista de mods ahora muestra la versión de cada mod cargado a la izquierda de su icono de chincheta.",
-          "zh-cn": "- 左侧 MOD 列表现在会在置顶图标左边显示各 MOD 实际加载的版本号。",
-          "zh-tw": "- 左側 MOD 清單現在會在置頂圖示左邊顯示各 MOD 實際載入的版本號碼。",
-          "ru": "- В списке модов версия каждого загруженного мода теперь отображается слева от значка закрепления.",
-          "ja-jp": "- MOD 一覧で、読み込まれた各 MOD のバージョンがピン留めアイコンの左側に表示されるようになりました。",
-          "pl": "- Na liście modów wersja każdego załadowanego moda jest teraz widoczna po lewej stronie jego ikony przypięcia.",
-          "pt-br": "- A lista de mods agora mostra a versão de cada mod carregado à esquerda do ícone de fixar."
+          "en-us": "- The settings page now has category tabs, cross-category search, a gear menu for advanced options, reset and refresh, and mouse-following descriptions that move above the pointer when needed. Dropdowns open in the settings area with scrolling; the active category is easier to identify. The MOD list keeps its selected-row highlight and right-click pin menu.",
+          "de": "- Die Einstellungsseite bietet jetzt Kategorie-Tabs, eine kategorienübergreifende Suche, ein Zahnradmenü für erweiterte Optionen, Zurücksetzen und Aktualisieren sowie dem Mauszeiger folgende Beschreibungen, die bei Bedarf oberhalb erscheinen. Dropdowns öffnen sich scrollbar im Einstellungsbereich; die aktive Kategorie ist besser erkennbar. Die MOD-Liste behält ihre Hervorhebung der ausgewählten Zeile und ihr Rechtsklick-Menü zum Anheften.",
+          "fr": "- La page des paramètres propose désormais des onglets de catégorie, une recherche dans toutes les catégories, un menu engrenage pour les options avancées, la réinitialisation et l’actualisation, ainsi que des descriptions qui suivent la souris et passent au-dessus si nécessaire. Les listes déroulantes s’ouvrent avec défilement dans la zone des paramètres ; la catégorie active est plus visible. La liste des MODs conserve la mise en évidence de la ligne sélectionnée et son menu contextuel d’épinglage.",
+          "it": "- La pagina delle impostazioni ora offre schede per categoria, ricerca tra tutte le categorie, un menu a ingranaggio per opzioni avanzate, ripristino e aggiornamento, oltre a descrizioni che seguono il puntatore e si spostano sopra quando necessario. Gli elenchi a discesa si aprono nell’area delle impostazioni e supportano lo scorrimento; la categoria attiva è più evidente. L’elenco delle MOD mantiene l’evidenziazione della riga selezionata e il menu contestuale per fissare o rimuovere il fissaggio.",
+          "ko-kr": "- 설정 페이지에 카테고리 탭, 모든 카테고리 검색, 고급 옵션·초기화·새로고침을 위한 톱니 메뉴가 추가되었습니다. 설명은 마우스를 따라 표시되며 공간이 부족하면 위쪽으로 이동합니다. 드롭다운은 설정 영역에서 열리고 스크롤할 수 있으며, 활성 카테고리가 더 잘 보입니다. MOD 목록의 선택 강조와 우클릭 고정 메뉴도 유지됩니다.",
+          "es": "- La página de ajustes ahora incluye pestañas por categoría, búsqueda en todas las categorías, un menú de engranaje para opciones avanzadas, restablecer y actualizar, y descripciones que siguen el cursor y se colocan encima cuando hace falta. Los desplegables se abren con desplazamiento en el área de ajustes y la categoría activa se distingue mejor. La lista de mods conserva el resaltado de la fila seleccionada y el menú contextual para fijar o desfijar.",
+          "zh-cn": "- 设置页面新增分组页签、跨分组搜索，以及集中管理高级项、恢复默认和刷新的齿轮菜单。说明会跟随鼠标，空间不足时移到鼠标上方；下拉菜单在设置区域内展开并支持滚动，当前分组更醒目。MOD 列表保留选中高亮和右键置顶菜单。",
+          "zh-tw": "- 設定頁面新增分類頁籤、跨分類搜尋，以及集中管理進階項目、還原預設值與重新整理的齒輪選單。說明會跟隨滑鼠，空間不足時移至滑鼠上方；下拉選單在設定區域內展開並支援捲動，目前分類更醒目。MOD 清單保留選取反白與右鍵置頂選單。",
+          "ru": "- На странице настроек появились вкладки категорий, поиск по всем категориям, меню с шестерёнкой для расширенных параметров, сброса и обновления, а также описания, следующие за курсором и перемещающиеся выше при нехватке места. Выпадающие списки открываются в области настроек и прокручиваются; активная категория заметнее. В списке модов сохранены выделение выбранной строки и контекстное меню закрепления.",
+          "ja-jp": "- 設定ページにカテゴリタブ、全カテゴリ検索、詳細設定・初期化・更新をまとめた歯車メニューを追加しました。説明はマウスに追従し、下に表示する余裕がない場合は上側に移動します。ドロップダウンは設定領域内で開き、スクロールできます。現在のカテゴリも見分けやすくなりました。MOD一覧の選択行ハイライトと右クリックのピン留めメニューも維持されています。",
+          "pl": "- Strona ustawień zawiera teraz karty kategorii, wyszukiwanie we wszystkich kategoriach, menu zębatki dla opcji zaawansowanych, resetowania i odświeżania oraz opisy podążające za kursorem i przenoszone nad niego, gdy brakuje miejsca. Listy rozwijane otwierają się w obszarze ustawień i obsługują przewijanie; aktywna kategoria jest lepiej widoczna. Lista MOD zachowuje wyróżnienie wybranego wiersza i menu przypinania dostępne prawym przyciskiem.",
+          "pt-br": "- A página de configurações agora tem abas por categoria, busca em todas as categorias, um menu de engrenagem para opções avançadas, restauração e atualização, além de descrições que acompanham o mouse e sobem quando falta espaço. As listas suspensas abrem na área de configurações e permitem rolagem; a categoria ativa fica mais visível. A lista de MODs mantém o destaque da linha selecionada e o menu de contexto para fixar ou desafixar."
         },
         "assets": [
           {
-            "name": "OC2ModSettings-v1.3.2.zip",
-            "size": 87365,
-            "sha256": "4d725e2b26297032b8fe8dbb38bd7b65c3b61966945900f694f1040567175a9e"
+            "name": "OC2ModSettings-v1.3.4.zip",
+            "size": 90496,
+            "sha256": "9856b6e9db682cf3fe336c4c9d311d770b6ffcbeed5fdf4a0402ffff28e74181"
+          }
+        ]
+      },
+      {
+        "tag": "v1.3.3",
+        "version": "1.3.3",
+        "publishedAt": "2026-12-08T20:32:09Z",
+        "changelogs": {
+          "en-us": "- The MOD list now uses a clearer selected-row highlight and a right-click menu to pin or unpin MODs. Names and versions keep a stable layout.",
+          "de": "- Die MOD-Liste hebt die ausgewählte Zeile jetzt deutlicher hervor und bietet per Rechtsklick ein Menü zum Anheften und Lösen. Namen und Versionen behalten ein stabiles Layout.",
+          "fr": "- La liste des MODs met désormais davantage en évidence la ligne sélectionnée et propose un menu contextuel pour épingler ou désépingler un MOD. Les noms et les versions gardent une mise en page stable.",
+          "it": "- L’elenco delle MOD evidenzia meglio la riga selezionata e offre un menu contestuale per fissare o rimuovere il fissaggio. Nomi e versioni mantengono una disposizione stabile.",
+          "ko-kr": "- MOD 목록에서 선택한 행이 더 뚜렷하게 표시되며, 마우스 오른쪽 버튼 메뉴에서 MOD를 고정하거나 해제할 수 있습니다. 이름과 버전의 배치는 고정됩니다.",
+          "es": "- La lista de mods resalta mejor la fila seleccionada e incorpora un menú contextual para fijar o desfijar mods. Los nombres y las versiones mantienen una disposición estable.",
+          "zh-cn": "- MOD 列表更醒目地显示当前选中项，并新增右键菜单用于置顶或取消置顶。名称和版本号保持稳定排布。",
+          "zh-tw": "- MOD 清單會更明顯地標示目前選取項目，並新增右鍵選單以置頂或取消置頂。名稱與版本號維持固定排列。",
+          "ru": "- В списке модов выбранная строка теперь заметнее, а контекстное меню позволяет закреплять и откреплять моды. Расположение названий и версий остаётся неизменным.",
+          "ja-jp": "- MOD 一覧で選択中の行がより分かりやすくなり、右クリックメニューから MOD をピン留め／解除できます。名前とバージョンの位置は変わりません。",
+          "pl": "- Wybrany wiersz na liście modów jest teraz wyraźniej oznaczony, a menu kontekstowe pozwala przypinać i odpinać mody. Położenie nazw i wersji pozostaje stałe.",
+          "pt-br": "- A lista de MODs destaca melhor a linha selecionada e oferece um menu de contexto para fixar ou desafixar MODs. Nomes e versões mantêm uma posição estável."
+        },
+        "assets": [
+          {
+            "name": "OC2ModSettings-v1.3.3.zip",
+            "size": 88255,
+            "sha256": "17f5ebd84d8708ffb0a1c3f6c5da33eedfc74af952fff347eaa11ac50147f4f6"
           }
         ]
       }
