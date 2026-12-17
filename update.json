@@ -258,11 +258,11 @@
         "assets": [
           {
             "name": "HostUtilities.zip",
-            "size": 2686713,
-            "sha256": "de4cb7ea9ff525393595c2e1ad5bed461014c1f5a1a5d6998e53fe8b0b08744c"
+            "size": 2683449,
+            "sha256": "2904d58b387c9ae58bbd15df28ca51e8dd39163bfedc34752a168e5991a46583"
           }
         ],
-        "publishedAt": "2026-12-17T21:59:48Z"
+        "publishedAt": "2026-12-17T22:13:24Z"
       },
       {
         "minResourceVersion": "1.0.3",
