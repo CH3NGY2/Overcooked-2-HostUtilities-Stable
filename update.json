@@ -386,6 +386,48 @@
   "resources": {
     "releases": [
       {
+        "version": "1.0.7",
+        "tag": "v1.0.7",
+        "minModVersion": "1.9.0",
+        "resourceFormat": 1,
+        "changelog": "精简了天冷冷的音效包，保留原始音质。",
+        "sourceCommit": "bd6a7a0d6633a6b14bad1f97f3a408071d3aaff3",
+        "assets": [
+          {
+            "name": "HostUtilities.Resources.zip",
+            "size": 8055843,
+            "sha256": "f8e726446dbfb9a97e3afe5b8e8ae05479f73878e5d9a32723717dd8ba208610"
+          },
+          {
+            "name": "HostUtilities.Resources.manifest",
+            "size": 64167,
+            "sha256": "d10e9cbbdf34d02c025e945ab554e540432df9f319852a2a399ac9bc01ed7dcf"
+          },
+          {
+            "name": "release-metadata.json",
+            "size": 1634,
+            "sha256": "0db0a37cabc4a210b309a4605767b2f782ceff66e05e33e1326eb3eada230c17"
+          }
+        ],
+        "publishedAt": "2026-12-17T18:13:18Z",
+        "changelogSha256": "ac3d30a90a19be6ce83fb3c2db76aedb4834fe856b557f010bf80e0bac5516c4",
+        "changelogs": {
+          "en-us": "Reduced the size of the sound pack by 天冷冷 without changing the audio quality.",
+          "de": "Das Soundpaket von 天冷冷 ist jetzt kleiner, bei unveränderter Audioqualität.",
+          "fr": "Le pack de sons de 天冷冷 est plus léger, sans perte de qualité audio.",
+          "it": "Il pacchetto di suoni di 天冷冷 è ora più leggero, senza perdita di qualità audio.",
+          "ko-kr": "음질을 그대로 유지하면서 天冷冷의 효과음 팩 용량을 줄였습니다.",
+          "es": "Se ha reducido el tamaño del paquete de sonidos de 天冷冷 sin cambiar la calidad del audio.",
+          "zh-cn": "精简了天冷冷的音效包，保留原始音质。",
+          "zh-tw": "精簡了天冷冷的音效包，保留原始音質。",
+          "ru": "Уменьшен размер набора звуков от 天冷冷 без потери качества.",
+          "ja-jp": "音質はそのままに、天冷冷の効果音パックの容量を削減しました。",
+          "pl": "Zmniejszono rozmiar pakietu dźwięków autorstwa 天冷冷 bez utraty jakości dźwięku.",
+          "pt-br": "O pacote de sons de 天冷冷 ficou menor, sem perda de qualidade de áudio."
+        },
+        "changelogsSha256": "c00d8154fe3726637df54a4cc65812064688d4c06b785e556457751fa4819ca3"
+      },
+      {
         "version": "1.0.6",
         "tag": "v1.0.6",
         "minModVersion": "1.9.0",
