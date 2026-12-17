@@ -48,8 +48,8 @@ jobs:
         uses: nicennnnnnnlee/action-gitee-release@master
         with:
           gitee_action: delete_release
-          gitee_owner: ${{ github.repository_owner }}
-          gitee_repo: ${{ github.event.repository.name }}
+          gitee_owner: ${{ secrets.GITEE_OWNER }}
+          gitee_repo: ${{ secrets.GITEE_REPO }}
           gitee_token: ${{ secrets.GITEE_TOKEN }}
           gitee_tag_name: ${{ github.event.release.tag_name }}
 
@@ -60,8 +60,8 @@ jobs:
         uses: nicennnnnnnlee/action-gitee-release@master
         with:
           gitee_action: create_release
-          gitee_owner: ${{ github.repository_owner }}
-          gitee_repo: ${{ github.event.repository.name }}
+          gitee_owner: ${{ secrets.GITEE_OWNER }}
+          gitee_repo: ${{ secrets.GITEE_REPO }}
           gitee_token: ${{ secrets.GITEE_TOKEN }}
 
           gitee_tag_name: ${{ github.event.release.tag_name }}
