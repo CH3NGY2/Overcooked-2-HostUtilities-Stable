@@ -386,6 +386,48 @@
   "resources": {
     "releases": [
       {
+        "version": "1.0.6",
+        "tag": "v1.0.6",
+        "minModVersion": "1.9.0",
+        "resourceFormat": 1,
+        "changelog": "更新了天冷冷的音效包",
+        "sourceCommit": "39948cabdebd71b8c5bb17659c638708eab11351",
+        "assets": [
+          {
+            "name": "HostUtilities.Resources.zip",
+            "size": 20771684,
+            "sha256": "c5529356174d33e7026fa68e4d3f63f0c6b16caa269d123cae37e66597052d34"
+          },
+          {
+            "name": "HostUtilities.Resources.manifest",
+            "size": 64213,
+            "sha256": "2b9326b229d682da685e406d21181849d637445b1826f45d58e096c1d226e8d1"
+          },
+          {
+            "name": "release-metadata.json",
+            "size": 1192,
+            "sha256": "8804461701d9bb93983340c0478675827d3ee868bea5707178d0d9e19e6659fe"
+          }
+        ],
+        "publishedAt": "2026-12-17T18:01:39Z",
+        "changelogSha256": "d1f42c3c99fdbcb97c91b58af56789cb3379829d4e8a6984547427de5f80c3e8",
+        "changelogs": {
+          "en-us": "Updated the sound pack by 天冷冷.",
+          "de": "Das Soundpaket von 天冷冷 wurde aktualisiert.",
+          "fr": "Le pack de sons de 天冷冷 a été mis à jour.",
+          "it": "Il pacchetto di suoni di 天冷冷 è stato aggiornato.",
+          "ko-kr": "天冷冷의 효과음 팩을 업데이트했습니다.",
+          "es": "Se ha actualizado el paquete de sonidos de 天冷冷.",
+          "zh-cn": "更新了天冷冷的音效包",
+          "zh-tw": "更新了天冷冷的音效包",
+          "ru": "Обновлён набор звуков от 天冷冷.",
+          "ja-jp": "天冷冷の効果音パックを更新しました。",
+          "pl": "Zaktualizowano pakiet dźwięków autorstwa 天冷冷.",
+          "pt-br": "O pacote de sons de 天冷冷 foi atualizado."
+        },
+        "changelogsSha256": "30ba83a5ebcc4a5158293ff5021b53ee98aec67850fed238cfb2c77d73ab978d"
+      },
+      {
         "version": "1.0.5",
         "tag": "v1.0.5",
         "minModVersion": "1.9.0",
